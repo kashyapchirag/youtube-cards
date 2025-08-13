@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", "Arial", "sans-seri";
+}
+
+.container {
+    margin: auto;
+    background-color: rgb(49, 45, 40);
+    width: 1000px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 90%;
+    height: 30%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    padding: 25px;
+    box-sizing: border-box;
+    
+
+}
+
+.card .img {
+    height: 100%;
+    position: relative;
+
+
+}
+
+.card .img img {
+    height: 100%;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.card .duration{
+    background-color: black;
+    opacity: 0.7;
+    color: white;
+    padding: 2px;
+    box-sizing: border-box;
+    border-radius: 4px;
+    font-size: 15px;
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+}
+
+.card .text{
+    padding-top: 9px;
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    row-gap: 18px;
+}
+
+.card .text h1{
+    font-size: 15px;
+}
+.card .text p{
+    font-size: 12px;
+    font-weight: bold;
+    color: #909090;
+}
